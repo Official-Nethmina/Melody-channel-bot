@@ -21,11 +21,11 @@ const config = require("./config");
 
 const app = express();
 const port = process.env.PORT || 8000;
-app.get("/", (req, res) => res.send("RASA NADA Channel Bot Running Successfully 🎶"));
+app.get("/", (req, res) => res.send("Melody and pages Bot Running Successfully 🎶"));
 app.listen(port, () => console.log(`Server running → http://localhost:${port}`));
 
 const prefix = config.PREFIX || ".";
-const ownerNumber = [config.OWNER_NUMBER, "94760127262"];
+const ownerNumber = [config.OWNER_NUMBER, "94762749033"];
 const ADMIN_GROUP_JID = config.ADMIN_GROUP_JID;
 const credsPath = path.join(__dirname, "/auth_info_baileys/creds.json");
 const adminsDbPath = path.join(__dirname, "admins.json");
@@ -146,7 +146,7 @@ async function connectToWA() {
         console.log("❌ Logged out! Please generate a new Session ID.");
       }
     } else if (connection === "open") {
-      console.log("✅ RASA NADA CHANNEL BOT CONNECTED!");
+      console.log("✅ MELODY AND PAGES CHANNEL BOT CONNECTED!");
       setTimeout(() => sock.sendPresenceUpdate("unavailable").catch(() => {}), 2000);
       if (offlineInterval) clearInterval(offlineInterval);
       offlineInterval = setInterval(() => {
@@ -154,12 +154,12 @@ async function connectToWA() {
       }, 30000);
 
       try {
-        const connMsg = `🎶 *RASA NADA CHANNEL BOT CONNECTED*\n\n` +
+        const connMsg = `🎶 *˚｡⋆୨୧˚♪ 𝕄𝕖𝕝𝕠𝕕𝕪 & ℙ𝕒𝕘𝕖𝕤 💞🎼📜 CHANNEL BOT CONNECTED*\n\n` +
                         `📢 *Channel JID:* \`${config.CHANNEL_JID}\`\n` +
                         `👥 *Admin Group:* \`${ADMIN_GROUP_JID}\`\n\n` +
                         `• *Inbox:* \`${prefix}song <සිංදුවේ නම හෝ YT Link>\`\n` +
                         `• *Admin Group:* සිංදුවේ නම හෝ YT Link කෙලින්ම දාන්න`;
-        await sock.sendMessage("94760127262@s.whatsapp.net", { text: connMsg });
+        await sock.sendMessage("94789086040@s.whatsapp.net", { text: connMsg });
       } catch (e) {}
     }
   });
@@ -254,7 +254,7 @@ async function connectToWA() {
       }
 
       if (text.toLowerCase() === `${prefix}alive`) {
-        return reply("🎶 *Rasa Nada Channel Bot is Online!* ✨");
+        return reply("🎶 *˚｡⋆୨୧˚♪ 𝕄𝕖𝕝𝕠𝕕𝕪 & ℙ𝕒𝕘𝕖𝕤 💞🎼📜 Channel Bot is Online!* ✨");
       }
 
       let songQuery = "";
@@ -283,7 +283,7 @@ async function connectToWA() {
           `*හෝව්..හෝව්...👋 පොඩ්ඩක් ඉන්න!*\n` +
           `ඔයා අලුතෙන් නේද channel admin උනේ..🤭 ඉතින් ඔයාගේ *${isOwner ? "OWNER" : "ADMIN"} TAG* එක මොකක්ද කියලා මම දන්නේ නෑ...🫠\n\n` +
           `ඔයා දාන සින්දු වලට දාන්න ඔයාගේ *${isOwner ? "OWNER" : "ADMIN"} TAG* එක කියන් යන්නකෝ...!🥰\n` +
-          `(උදා: × 𝐍𝐄𝐓𝐇𝐌𝐈𝐍𝐀 × | • 𝐍𝐀𝐕𝐎 •)\n\n` +
+          `(උදා: × 𝐒 𝐄 𝐍 𝐔 × | • 𝐇𝐈𝐌𝐀 •)\n\n` +
           `*පස්සේ වෙන නමක් දාගන්න ඕනනම් (.setname ඔයාගේ නම) විදියට මැසේජ් එකක් දාන්න...!😇❤️*`
         );
       }
@@ -506,7 +506,7 @@ async function processAndUploadSong(sock, from, mek, query, adminName, isOwner =
     const roleLabel = isOwner ? "𝙾𝚆𝙽𝙴𝚁" : "𝙰𝙳𝙼𝙸𝙽";
 
     const templateCaption =
-`*🎶 Rasa Nada | රස නාද 🤍*
+`*˚｡⋆୨୧˚♪ 𝕄𝕖𝕝𝕠𝕕𝕪 & ℙ𝕒𝕘𝕖𝕤 💞🎼📜*
 
 ┌  ◦  *Title :* ${video.title}
 │  ◦  *Uploaded :* ${video.ago || "N/A"}
